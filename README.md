@@ -1,16 +1,40 @@
-## Hi there 👋
+# Olá, eu sou Joyce Madalena 👋
 
-<!--
-**JoyceMadalena/JoyceMadalena** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedora Front-End focada na criação de interfaces modernas, acessíveis e responsivas.
 
-Here are some ideas to get you started:
+## 👩‍💻 Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Ciência da Computação — UEPB
+📚 Pós-graduanda em Desenvolvimento Full Stack
+💻 Desenvolvedora Front-End na Secretaria de Estado da Ciência e Tecnologia da Paraíba
+🌱 Estudando Node.js, arquitetura Front-End e aplicações escaláveis
+⚡ Foco em React, Next.js e boas práticas de desenvolvimento
+
+
+## 🚀 Tecnologias
+
+💻 JavaScript
+⚛️ React
+▲ Next.js
+🔷 TypeScript
+🌐 HTML5
+🎨 CSS3
+🔌 APIs REST
+🛠️ Git & GitHub
+🧩 CMS (Ghost & WordPress)
+
+## 📌 Projetos públicos
+
+📂 Sistema de Projetos
+Aplicação desenvolvida com React/Next.js focada em gerenciamento de projetos, dashboard dinâmico e integração com APIs.
+
+🧱 Components Base
+Repositório voltado para criação de componentes reutilizáveis com foco em responsividade e clean code.
+
+🔗 https://github.com/JoyceMadalena/components-base
+
+
+## 🌐 Contato
+
+🔗 LinkedIn:  https://www.linkedin.com/in/joyce-madalena-vicente-da-silva-2823791b6
+🔗 Portifólio:  https://joycemadalena.github.io/
