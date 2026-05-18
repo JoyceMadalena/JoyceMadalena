@@ -4,7 +4,7 @@ Desenvolvedora Front-End focada na criação de interfaces modernas, acessíveis
 
 ## 👩‍💻 Sobre mim
 
-🎓 Ciência da Computação — UEPB
+🎓 Ciência da Computação - UEPB
 📚 Pós-graduanda em Desenvolvimento Full Stack
 💻 Desenvolvedora Front-End na Secretaria de Estado da Ciência e Tecnologia da Paraíba
 🌱 Estudando Node.js, arquitetura Front-End e aplicações escaláveis
